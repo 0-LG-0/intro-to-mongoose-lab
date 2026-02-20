@@ -10,8 +10,9 @@ const connect = async () => {
     await runQueries()
 
     await mongoose.disconnect()
-
+    console.log('exiting...')
     process.exit()
+    
 }
 
 const runQueries = async () => {
@@ -75,7 +76,7 @@ const quit = () => {
         console.log('\n')
         const quit = prompt('Press ENTER to quit - Press B to return: ')
         if (quit == 'B') {
-            console.log('\n')
+            return firstQ()
         }else {
             console.log('\nThankyou for using CRM system')
         } 
